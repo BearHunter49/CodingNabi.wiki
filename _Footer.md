@@ -1,1 +1,1 @@
-CodingNabi: [Home](#CodingNabi)
+CodingNabi: [Home](https://github.com/BearHunter49/CodingNabi/wiki)
