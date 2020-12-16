@@ -8,3 +8,4 @@
 - Kotlin 1.4.10
 - Gradle 4.1.1
 - Timber 4.7.1
+- [PRNDCompany/YouTubePlayerView](https://github.com/PRNDcompany/YouTubePlayerView)
